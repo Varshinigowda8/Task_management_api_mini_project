@@ -1,0 +1,13 @@
+[
+  {
+    "taskId": "uuid-v4",
+    "title": "Finish API docs",
+    "description": "Write full documentation",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2025-11-01T18:00:00Z",
+    "tags": ["documentation", "urgent"],
+    "createdAt": "2025-10-30T10:00:00Z",
+    "updatedAt": "2025-10-30T10:00:00Z"
+  }
+]
